@@ -1,0 +1,240 @@
+{"run_id":"nightly-100","build":100,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-100","build":100,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-100","build":100,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-100","build":100,"test_id":"link.oper_up","protocol":"link","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-100","build":100,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-100","build":100,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-100","build":100,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-2","status":"fail","message":"LLDP neighbor missing on eth2: expected spine-2"}
+{"run_id":"nightly-100","build":100,"test_id":"link.oper_up","protocol":"link","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-100","build":100,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-100","build":100,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-100","build":100,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-100","build":100,"test_id":"link.oper_up","protocol":"link","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-100","build":100,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-100","build":100,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-100","build":100,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-100","build":100,"test_id":"link.oper_up","protocol":"link","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-101","build":101,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-101","build":101,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-101","build":101,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-101","build":101,"test_id":"link.oper_up","protocol":"link","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-101","build":101,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-101","build":101,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-101","build":101,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-101","build":101,"test_id":"link.oper_up","protocol":"link","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-101","build":101,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-101","build":101,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-101","build":101,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-101","build":101,"test_id":"link.oper_up","protocol":"link","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-101","build":101,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-101","build":101,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-101","build":101,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-101","build":101,"test_id":"link.oper_up","protocol":"link","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-102","build":102,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-102","build":102,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-102","build":102,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-102","build":102,"test_id":"link.oper_up","protocol":"link","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-102","build":102,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-102","build":102,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-102","build":102,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-2","status":"fail","message":"LLDP neighbor missing on eth1: expected spine-2"}
+{"run_id":"nightly-102","build":102,"test_id":"link.oper_up","protocol":"link","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-102","build":102,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-102","build":102,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-102","build":102,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-102","build":102,"test_id":"link.oper_up","protocol":"link","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-102","build":102,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-102","build":102,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-102","build":102,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-102","build":102,"test_id":"link.oper_up","protocol":"link","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-103","build":103,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-103","build":103,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-103","build":103,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-103","build":103,"test_id":"link.oper_up","protocol":"link","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-103","build":103,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-103","build":103,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-103","build":103,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-103","build":103,"test_id":"link.oper_up","protocol":"link","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-103","build":103,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-103","build":103,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-103","build":103,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-103","build":103,"test_id":"link.oper_up","protocol":"link","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-103","build":103,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-103","build":103,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-103","build":103,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-103","build":103,"test_id":"link.oper_up","protocol":"link","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-104","build":104,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-104","build":104,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"error","message":"timeout after 300s waiting for pod leaf-1 to become ready"}
+{"run_id":"nightly-104","build":104,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-1","status":"error","message":"timeout after 300s waiting for pod leaf-1 to become ready"}
+{"run_id":"nightly-104","build":104,"test_id":"link.oper_up","protocol":"link","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-104","build":104,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"error","message":"timeout after 300s waiting for pod leaf-2 to become ready"}
+{"run_id":"nightly-104","build":104,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"error","message":"timeout after 300s waiting for pod leaf-2 to become ready"}
+{"run_id":"nightly-104","build":104,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-2","status":"error","message":"timeout after 300s waiting for pod leaf-2 to become ready"}
+{"run_id":"nightly-104","build":104,"test_id":"link.oper_up","protocol":"link","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-104","build":104,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-104","build":104,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-104","build":104,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-104","build":104,"test_id":"link.oper_up","protocol":"link","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-104","build":104,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-104","build":104,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"error","message":"timeout after 300s waiting for pod leaf-4 to become ready"}
+{"run_id":"nightly-104","build":104,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-104","build":104,"test_id":"link.oper_up","protocol":"link","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-105","build":105,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-105","build":105,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-105","build":105,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-105","build":105,"test_id":"link.oper_up","protocol":"link","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-105","build":105,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-105","build":105,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-105","build":105,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-2","status":"fail","message":"LLDP neighbor missing on eth2: expected spine-1"}
+{"run_id":"nightly-105","build":105,"test_id":"link.oper_up","protocol":"link","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-105","build":105,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-105","build":105,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-105","build":105,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-105","build":105,"test_id":"link.oper_up","protocol":"link","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-105","build":105,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-105","build":105,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-105","build":105,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-105","build":105,"test_id":"link.oper_up","protocol":"link","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-106","build":106,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-106","build":106,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-106","build":106,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-106","build":106,"test_id":"link.oper_up","protocol":"link","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-106","build":106,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-106","build":106,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-106","build":106,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-106","build":106,"test_id":"link.oper_up","protocol":"link","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-106","build":106,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-106","build":106,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-106","build":106,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-106","build":106,"test_id":"link.oper_up","protocol":"link","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-106","build":106,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-106","build":106,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-106","build":106,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-106","build":106,"test_id":"link.oper_up","protocol":"link","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-107","build":107,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-107","build":107,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-107","build":107,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-107","build":107,"test_id":"link.oper_up","protocol":"link","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-107","build":107,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-107","build":107,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-107","build":107,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-2","status":"fail","message":"LLDP neighbor missing on eth4: expected spine-1"}
+{"run_id":"nightly-107","build":107,"test_id":"link.oper_up","protocol":"link","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-107","build":107,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"fail","message":"BGP session to 10.0.2.1 (spine-1) not established: expected ASN 65101, got 65011"}
+{"run_id":"nightly-107","build":107,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"fail","message":"BGP session to 10.0.2.2 (spine-2) not established: expected ASN 65102, got 65012"}
+{"run_id":"nightly-107","build":107,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-107","build":107,"test_id":"link.oper_up","protocol":"link","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-107","build":107,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-107","build":107,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-107","build":107,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-107","build":107,"test_id":"link.oper_up","protocol":"link","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-108","build":108,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-108","build":108,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-108","build":108,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-108","build":108,"test_id":"link.oper_up","protocol":"link","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-108","build":108,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-108","build":108,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-108","build":108,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-108","build":108,"test_id":"link.oper_up","protocol":"link","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-108","build":108,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"fail","message":"BGP session to 10.0.2.1 (spine-1) not established: expected ASN 65101, got 65011"}
+{"run_id":"nightly-108","build":108,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"fail","message":"BGP session to 10.0.2.2 (spine-2) not established: expected ASN 65102, got 65012"}
+{"run_id":"nightly-108","build":108,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-108","build":108,"test_id":"link.oper_up","protocol":"link","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-108","build":108,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-108","build":108,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-108","build":108,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-108","build":108,"test_id":"link.oper_up","protocol":"link","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-109","build":109,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-109","build":109,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-109","build":109,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-109","build":109,"test_id":"link.oper_up","protocol":"link","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-109","build":109,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-109","build":109,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-109","build":109,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-109","build":109,"test_id":"link.oper_up","protocol":"link","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-109","build":109,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"fail","message":"BGP session to 10.0.2.1 (spine-1) not established: expected ASN 65101, got 65011"}
+{"run_id":"nightly-109","build":109,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"fail","message":"BGP session to 10.0.2.2 (spine-2) not established: expected ASN 65102, got 65012"}
+{"run_id":"nightly-109","build":109,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-109","build":109,"test_id":"link.oper_up","protocol":"link","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-109","build":109,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-109","build":109,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-109","build":109,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-109","build":109,"test_id":"link.oper_up","protocol":"link","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-110","build":110,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-110","build":110,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-110","build":110,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-110","build":110,"test_id":"link.oper_up","protocol":"link","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-110","build":110,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-110","build":110,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-110","build":110,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-110","build":110,"test_id":"link.oper_up","protocol":"link","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-110","build":110,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"fail","message":"BGP session to 10.0.2.1 (spine-1) not established: expected ASN 65101, got 65011"}
+{"run_id":"nightly-110","build":110,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"fail","message":"BGP session to 10.0.2.2 (spine-2) not established: expected ASN 65102, got 65012"}
+{"run_id":"nightly-110","build":110,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-110","build":110,"test_id":"link.oper_up","protocol":"link","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-110","build":110,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-110","build":110,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-110","build":110,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-110","build":110,"test_id":"link.oper_up","protocol":"link","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-111","build":111,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-111","build":111,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"error","message":"timeout after 300s waiting for pod leaf-1 to become ready"}
+{"run_id":"nightly-111","build":111,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-111","build":111,"test_id":"link.oper_up","protocol":"link","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-111","build":111,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"error","message":"timeout after 300s waiting for pod leaf-2 to become ready"}
+{"run_id":"nightly-111","build":111,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"error","message":"timeout after 300s waiting for pod leaf-2 to become ready"}
+{"run_id":"nightly-111","build":111,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-111","build":111,"test_id":"link.oper_up","protocol":"link","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-111","build":111,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"fail","message":"BGP session to 10.0.2.1 (spine-1) not established: expected ASN 65101, got 65011"}
+{"run_id":"nightly-111","build":111,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"error","message":"timeout after 300s waiting for pod leaf-3 to become ready"}
+{"run_id":"nightly-111","build":111,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-111","build":111,"test_id":"link.oper_up","protocol":"link","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-111","build":111,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-111","build":111,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"error","message":"timeout after 300s waiting for pod leaf-4 to become ready"}
+{"run_id":"nightly-111","build":111,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-111","build":111,"test_id":"link.oper_up","protocol":"link","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-112","build":112,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-112","build":112,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-112","build":112,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-112","build":112,"test_id":"link.oper_up","protocol":"link","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-112","build":112,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-112","build":112,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-112","build":112,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-112","build":112,"test_id":"link.oper_up","protocol":"link","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-112","build":112,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"fail","message":"BGP session to 10.0.2.1 (spine-1) not established: expected ASN 65101, got 65011"}
+{"run_id":"nightly-112","build":112,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"fail","message":"BGP session to 10.0.2.2 (spine-2) not established: expected ASN 65102, got 65012"}
+{"run_id":"nightly-112","build":112,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-112","build":112,"test_id":"link.oper_up","protocol":"link","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-112","build":112,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-112","build":112,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-112","build":112,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-112","build":112,"test_id":"link.oper_up","protocol":"link","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-113","build":113,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-113","build":113,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-113","build":113,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-113","build":113,"test_id":"link.oper_up","protocol":"link","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-113","build":113,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-113","build":113,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-113","build":113,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-2","status":"fail","message":"LLDP neighbor missing on eth2: expected spine-1"}
+{"run_id":"nightly-113","build":113,"test_id":"link.oper_up","protocol":"link","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-113","build":113,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"fail","message":"BGP session to 10.0.2.1 (spine-1) not established: expected ASN 65101, got 65011"}
+{"run_id":"nightly-113","build":113,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"fail","message":"BGP session to 10.0.2.2 (spine-2) not established: expected ASN 65102, got 65012"}
+{"run_id":"nightly-113","build":113,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-113","build":113,"test_id":"link.oper_up","protocol":"link","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-113","build":113,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-113","build":113,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-113","build":113,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-113","build":113,"test_id":"link.oper_up","protocol":"link","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-114","build":114,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-114","build":114,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-114","build":114,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-114","build":114,"test_id":"link.oper_up","protocol":"link","node":"leaf-1","status":"pass","message":""}
+{"run_id":"nightly-114","build":114,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-114","build":114,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-114","build":114,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-2","status":"fail","message":"LLDP neighbor missing on eth3: expected spine-2"}
+{"run_id":"nightly-114","build":114,"test_id":"link.oper_up","protocol":"link","node":"leaf-2","status":"pass","message":""}
+{"run_id":"nightly-114","build":114,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"fail","message":"BGP session to 10.0.2.1 (spine-1) not established: expected ASN 65101, got 65011"}
+{"run_id":"nightly-114","build":114,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-3","status":"fail","message":"BGP session to 10.0.2.2 (spine-2) not established: expected ASN 65102, got 65012"}
+{"run_id":"nightly-114","build":114,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-114","build":114,"test_id":"link.oper_up","protocol":"link","node":"leaf-3","status":"pass","message":""}
+{"run_id":"nightly-114","build":114,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-114","build":114,"test_id":"bgp.session_established","protocol":"bgp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-114","build":114,"test_id":"lldp.neighbor_matches_cabling","protocol":"lldp","node":"leaf-4","status":"pass","message":""}
+{"run_id":"nightly-114","build":114,"test_id":"link.oper_up","protocol":"link","node":"leaf-4","status":"pass","message":""}
